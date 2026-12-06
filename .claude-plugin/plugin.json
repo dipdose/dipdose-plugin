@@ -1,0 +1,21 @@
+{
+  "name": "dipdose",
+  "displayName": "DipDose",
+  "version": "1.0.0",
+  "description": "Ask what your pool or hot tub test says, whether to stay out of the water for now, and how much chlorine to add: the answers come from DipDose's pool calculators, with their safety lines and a link to the page that shows the working.",
+  "author": {
+    "name": "DipDose",
+    "email": "support@dipdose.com",
+    "url": "https://dipdose.com"
+  },
+  "homepage": "https://dipdose.com/connector",
+  "privacyPolicyUrl": "https://dipdose.com/privacy",
+  "repository": "https://github.com/dipdose/dipdose-plugin",
+  "license": "MIT",
+  "keywords": [
+    "pool care",
+    "hot tub",
+    "pool chemicals",
+    "water testing"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "dipdose",
+  "owner": {
+    "name": "DipDose",
+    "email": "support@dipdose.com"
+  },
+  "metadata": {
+    "description": "DipDose for Claude: pool and hot tub doses from DipDose's calculators."
+  },
+  "plugins": [
+    {
+      "name": "dipdose",
+      "source": "./",
+      "description": "What your pool or hot tub test says, and how much chlorine to add, from DipDose's calculators.",
+      "version": "1.0.0"
+    }
+  ]
+}

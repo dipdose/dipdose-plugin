@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dipdose": {
+      "type": "http",
+      "url": "https://dipdose.com/api/mcp"
+    }
+  }
+}
